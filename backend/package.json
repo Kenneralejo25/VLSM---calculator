@@ -1,0 +1,25 @@
+{
+  "name": "netsim-vlsm-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Cisco NetSim VLSM Subnetting Suite",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "vlsm",
+    "subnetting",
+    "cisco",
+    "networking"
+  ],
+  "author": "Antigravity",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
